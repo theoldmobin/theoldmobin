@@ -34,7 +34,8 @@
 
 ## 📊 GitHub Stats
 ![Mobin's GitHub stats](https://github-readme-stats.vercel.app/api?username=theoldmobin&show_icons=true&theme=radical)  
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=theoldmobin&layout=compact&theme=radical)  
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=theoldmobin&layout=compact&theme=radical&bg_color=30,e66465,9198e5&title_color=fff&text_color=000)  
+
 
 ---
 
