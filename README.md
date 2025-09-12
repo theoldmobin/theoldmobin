@@ -9,10 +9,9 @@
 ---
 
 ## 🧑‍💻 About Me
-- 🎓 Math student with a deep love in **C Language**  
+- 🎓 Math student with a deep love in **C Language** & **GNU/Linux**.
 - 🖥️ Into **Low level** consepts.  
-- 🕹️ Souls-like gamer & explorer of difficult worlds.  
-- 💪 Into **bodybuilding** and mental discipline.  
+- 🕹️ Souls-like gamer & explorer of difficult worlds.   
 - 📚 Kafka & Camus reader, because absurdity feels oddly real.  
 
 ---
@@ -33,8 +32,9 @@
 ---
 
 ## 📊 GitHub Stats
-![Mobin's GitHub stats](https://github-readme-stats.vercel.app/api?username=theoldmobin&show_icons=true&theme=radical)  
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=theoldmobin&layout=compact&theme=radical&bg_color=30,e66465,9198e5&title_color=fff&text_color=000)  
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=theoldmobin&layout=pie&theme=dark)](https://github.com/theoldmobin)
+
+
 
 
 ---
